@@ -8,4 +8,7 @@
 - Ändra kostnad successivt (under rutts gång). Här kanske vi även då kan lösa nuvarande länk i GUI.
 
 
+VI MÅSTE FIXA SÅ ATT STOP FUNKTIONEN GÖR SOM VI VILL! TÄNK IGENOM ORDENTLIGT
+
+
 
