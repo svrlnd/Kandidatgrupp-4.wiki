@@ -1,4 +1,3 @@
-- createPlan och createInstructions skulle kunna vara samma metod (KANKSE INTE SÅ VIKTIGT?)
 - Hur vet first_node vad den ska ska bli sen?
 - Att ta ett uppdrag. Använd funktionen stop.
 - Hur färgar vi vägarna? Hur ska vi sätta tillbaka färgen till röd när vi lämnat den? Hur gör vi med korsningslänkarna?
@@ -7,8 +6,7 @@
 - Funktion för när vi vill ta ett uppdrag.
 - Ändra kostnad successivt (under rutts gång). Här kanske vi även då kan lösa nuvarande länk i GUI.
 
-
-VI MÅSTE FIXA SÅ ATT STOP FUNKTIONEN GÖR SOM VI VILL! TÄNK IGENOM ORDENTLIGT
-
+Inte så prio:
+- createPlan och createInstructions skulle kunna vara samma metod
 
 
