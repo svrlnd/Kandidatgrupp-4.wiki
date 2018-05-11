@@ -5,6 +5,7 @@
 - Ändra antalet passagerare (ds.antal_passagerare) i metoden dropoff för att AGVn ska veta hur många som är in bilen. Just nu är det hårdkodat för bara ta två uppdrag.
 - Funktion för när vi vill ta ett uppdrag.
 - Ändra kostnad successivt (under rutts gång). Här kanske vi även då kan lösa nuvarande länk i GUI.
+- Lös så programmet inte kraschar när vi ej återställt hemsidan.
 
 Inte så prio:
 - createPlan och createInstructions skulle kunna vara samma metod
